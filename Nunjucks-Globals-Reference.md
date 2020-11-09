@@ -41,3 +41,35 @@ An array of nav menu locations and labels. _(default: `[{ label: "Primary", loca
 In this section, register custom image sizes that will be generated on upload.
 * **image_sizes** _(array)_  
 An array of custom image sizes names, widths, heights, and cropping options. _(default: `[{ name: "header_bg", width: 1400, height: 600, cropped: true }]`)_
+
+***
+## Required Plugins
+In this section, choose which plugins will be set as required plugins via TGM Plugin Activation.
+* **require_cmb2** _(boolean)_  
+Whether or not to set CMB2 as a required plugin. Method is built around a CMB2 workflow, and is required if you wish to use Method's Theme Options page, so it is recommended. _(default: true)_
+* **require_classic_editor** _(boolean)_  
+Whether or not to set the Classic Editor plugin as a required plugin (will disable Gutenberg). _(default: false)_
+* **require_classic_editor** _(boolean)_  
+Whether or not to set the GitHub Updater plugin as a required plugin (useful if using plugins from GitHub or planning on using GitHub for shipping theme updates). _(default: false)_
+* **require_cmb2_roadway_segments** _(boolean)_  
+Whether or not to set the CMB2 Roadway Segments plugin as a required plugin (adds a Google Maps field-type to CMB2). _(default: false)_
+
+***
+## Code
+Variables in this section are primarily used to write function names and the correct text domains to functions.php.
+* **code_textdomain** _(string)_  
+The text domain to use across functions.php. _(default: "method")_
+* **code_prefix** _(string)_  
+The prefix to use for all of the theme's functions. Generally the textdomain with an underscore added. _(default: "method\_")_
+* **code_layoutclass** _(string)_  
+The name of the theme's frontend layout class. This will be written to functions.php and all applicable template files. _(default: "MethodLayout")_
+
+***
+## Other
+Variables in this section deal with third-party libraries.
+* **jquery_version** _(string)_  
+The version of jQuery to load from Google's CDN (minified). _(default: "3.5.1")_
+* **googlefonts_css_url** _(url)_  
+The URL to a stylesheet provided by Google Fonts. If set, the stylesheet will be enqueued with a null version number to prevent a broken URL. _(default: "")_
+* **fontawesome_kit_url** _(url)_  
+The URL to a JS kit created and hosted on FontAwesome _(default: "")_

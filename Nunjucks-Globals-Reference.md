@@ -1,3 +1,5 @@
+**Please note: this page is currently out of date. Check back soon for an updated reference.**
+
 Below is an overview of options contained within `njk/templates/_globals-defaults.html`
 
 ***

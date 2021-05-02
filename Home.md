@@ -1,1 +1,1 @@
-Welcome to the method-generator wiki!
+Welcome to the Method Generator wiki. This is currently a work in progress.

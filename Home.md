@@ -1,1 +1,3 @@
-Welcome to the Method Generator wiki. This is currently a work in progress.
+# The Method Generator wiki has moved!
+
+View the new wiki [here](https://pixelwatt.github.io/method-wiki/docs/method-generator/getting-started).
